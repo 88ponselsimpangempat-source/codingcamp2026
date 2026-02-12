@@ -1,0 +1,168 @@
+/* Reset & Base Styles */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "Montserrat", sans-serif;
+	color: #333;
+	line-height: 1.6;
+	background-color: #811d1d;
+}
+
+.container {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 40px 20px;
+}
+
+/* Typography */
+h1 {
+	font-size: 5rem;
+	font-weight: 800;
+	line-height: 1;
+	margin-bottom: 5px;
+}
+h2 {
+	font-size: 2.5rem;
+	font-weight: 400;
+}
+h2 span {
+	font-weight: 800;
+}
+h3 {
+	font-size: 1.8rem;
+	margin-bottom: 15px;
+}
+
+/* Navbar */
+nav {
+	display: flex;
+	gap: 30px;
+	padding: 20px 50px;
+	font-weight: 600;
+}
+
+nav a {
+	text-decoration: none;
+	color: #3976a8;
+	font-size: 0.9rem;
+}
+
+/* Hero Section */
+.hero {
+	display: flex;
+	justify-content: center;
+	padding: 60px 20px;
+	background-color: #2b0606;
+}
+
+.hero-content {
+	display: flex;
+	align-items: center;
+	gap: 50px;
+	max-width: 1100px;
+	width: 100%;
+}
+
+.hero-image img {
+	width: 250px;
+	height: 250px;
+	border-radius: 20px;
+	object-fit: cover;
+}
+
+/* Split Layout (About & Contact) */
+.split {
+	display: flex;
+	justify-content: space-between;
+	gap: 60px;
+	align-items: flex-start;
+}
+
+.about,
+.contact-info {
+	flex: 2;
+}
+.software,
+.social-media {
+	flex: 1;
+}
+
+.circle-group {
+	display: flex;
+	gap: 15px;
+}
+
+.circle {
+	width: 50px;
+	height: 50px;
+	background-color: #339c29;
+	border-radius: 50%;
+	transition: transform 0.3s;
+}
+
+.circle:hover {
+	transform: scale(1.1);
+	background-color: #1a187c;
+}
+
+/* Project Grid */
+.projects {
+	background-color: #3a587a;
+	text-align: center;
+}
+
+.project-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 20px;
+	margin-top: 30px;
+}
+
+.project-card {
+	aspect-ratio: 4/3;
+	background-color: #922a92;
+	border-radius: 12px;
+	transition: 0.3s;
+}
+
+.project-card:hover {
+	background-color: #838d29;
+	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Footer & Copyright */
+footer {
+	background-color: #886ec5;
+	padding-top: 40px;
+}
+
+.copyright {
+	text-align: center;
+	padding: 20px;
+	background-color: #4c616b;
+	font-size: 0.85rem;
+	margin-top: 40px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+	.hero-content,
+	.split {
+		flex-direction: column;
+		text-align: center;
+	}
+
+	.hero-content {
+		align-items: center;
+	}
+	.circle-group {
+		justify-content: center;
+	}
+	h1 {
+		font-size: 3rem;
+	}
+}
